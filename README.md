@@ -1,6 +1,20 @@
 # BiFu Christmas Image Challenge
-$550, 55 winners (50 USDT x5, 30 USDT x10, 50 USDT futures trial x40). Deadline Dec 29 2026 16:59 WAT.
-Christmas image featuring BB Boy, official design unchanged.
-Entry: BB-Boy-Christmas.webp — Santa hat, glowing gift/LUXE PASS, gold tree, snow window, BiFu logo top-left, @JT_jig bottom-right.
-Character lock: compact black B mascot, short bull horns, half-lidded white oval eyes, gold smile no teeth, white gloves, chunky sneakers, exactly two arms/gloves/legs, no long torso.
-Source post: https://x.com/0xjei_/status/2135263776739905782
+
+## Rules
+- $550 pool, 55 winners: 50 USDT x5, 30 USDT x10, 50 USDT Futures Trial Funds x40.
+- Create a Christmas-themed image featuring BB Boy using official assets, original design unchanged.
+- Deadline: Dec 29, 2026, 16:59 WAT.
+- Official hashtags: #BiFu #BiFuChristmas #Christmas
+- Source post: https://x.com/0xjei_/status/2135263776739905782
+
+## What we want to do
+- Entry image: BB-Boy-Christmas.webp — BB Boy Santa hat on one horn, holding glowing gift with LUXE PASS ticket, gold Christmas tree, snow window, BiFu logo top-left, @JT_jig bottom-right.
+- Character lock: compact glossy black B mascot, short bull horns, large half-lidded white oval eyes, small gold smile no teeth, white forehead dot, white gloves, chunky black-white sneakers, exactly two arms/gloves/legs, no long torso, no duplicate face.
+- Caption (paste-ready):
+  BB Boy is ready for Christmas 🎄🖤💛
+  Merry Christmas from the luxe life — dream edition.
+  #BiFu #BiFuChristmas #Christmas
+- Timing plan: hold for Dec 25 morning post (deadline Dec 29), unless JT decides earlier. Do not split attention from BiFu video Reach grind closing Dec 26 16:59 WAT.
+- Post from main @jt_jig. Reply/engage comments fast for reach.
+
+- Official character reference: BB-official-character-sheet.png (official animated stickers contact sheet). Match this design exactly.
