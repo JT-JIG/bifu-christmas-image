@@ -18,3 +18,10 @@
 - Post from main @jt_jig. Reply/engage comments fast for reach.
 
 - Official character reference: BB-official-character-sheet.png (official animated stickers contact sheet). Match this design exactly.
+
+## Generated results ranked
+1. entry-4-sleigh.jpg — recommended entry
+2. entry-1-luxe-pass.jpg — backup
+3. entry-2-fireplace.jpg
+4. entry-5-snowglobe.jpg
+5. entry-3-vault.jpg
