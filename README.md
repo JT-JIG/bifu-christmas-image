@@ -25,3 +25,5 @@
 3. entry-2-fireplace.jpg
 4. entry-5-snowglobe.jpg
 5. entry-3-vault.jpg
+
+- Official Christmas reference: BB-official-christmas-reference.jpg from https://x.com/BifuGlobal/status/2135247238263963750 — Santa BB design guide.
