@@ -27,3 +27,5 @@
 5. entry-3-vault.jpg
 
 - Official Christmas reference: BB-official-christmas-reference.jpg from https://x.com/BifuGlobal/status/2135247238263963750 — Santa BB design guide.
+
+## Official Christmas outfit rule (Dec 27) — Generation must use the official Christmas clothing design exactly: oversized red knitted Santa hat with thick white fur trim + white pom-pom, red fleece cape/cloak with thick white fur trim + gold bell clasp, red gift sack with gold/red gifts, gold jingle bells, chunky black-and-white sneakers. Reference: BB-official-christmas-outfit image in repo. New top entry: entry-6-official-outfit-sleigh.webp (official outfit preserved). Deadline Dec 28, 2026 16:59 WAT. Hashtags #BiFu #BiFuChristmas #Christmas.
